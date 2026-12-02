@@ -5,7 +5,7 @@
 ![Machine Learning](https://img.shields.io/badge/method-machine%20learning-yellow)
 [![Documentation](https://readthedocs.org/projects/finding-eml/badge/?version=latest)](https://finding-eml.readthedocs.io/en/latest/)
 
-Full documentation for the **Finding eML** package — a machine learning classifier for identifying and analyzing memory-like (ML) NK cells from single-cell RNA sequencing data.
+Full documentation for the **Finding eML** package — a machine learning classifier for identifying and analyzing memory-like (ML) NK cells from single-cell RNA sequencing data of NK cells.
 
 📄 **[View Full Documentation](https://finding-eml.readthedocs.io/en/latest/)**
 
@@ -91,6 +91,7 @@ python3 -m eML.classify <arguments>
 - Each step of execution can also be run separately using the **[interactive execution](https://finding-eml.readthedocs.io/en/latest/interactive.html)** method.
 - Reference data and protein file are already included in the package. `--protein_file`, `--ref_model`, `--ref_adata` need to be called as shown in the example run (`/app/…`).
 - The classifier typically subsets the data to ~4,000 genes for classification. To retain all genes, transfer the NK_type column from the classified output back onto your original, full-gene AnnData object (matching on cell barcode).
+- We recommend to apply classifier on data of Natural Killer cells only as it is designed and trained for these specific type of cells to classify them into NK sub types.
 
 ---
 
