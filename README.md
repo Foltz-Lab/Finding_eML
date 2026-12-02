@@ -5,7 +5,7 @@
 ![Machine Learning](https://img.shields.io/badge/method-machine%20learning-yellow)
 [![Documentation](https://readthedocs.org/projects/finding-eml/badge/?version=latest)](https://finding-eml.readthedocs.io/en/latest/)
 
-Full documentation for the **Finding eML** package — a machine learning classifier for identifying and analyzing memory-like (ML) NK cells from single-cell RNA sequencing data of NK cells.
+Full documentation for the **Finding eML** package - a machine learning classifier for identifying and analyzing memory-like (ML) NK cells and conventional NK cells from single-cell RNA sequencing data of NK (Natural Killer) cells.
 
 📄 **[View Full Documentation](https://finding-eml.readthedocs.io/en/latest/)**
 
