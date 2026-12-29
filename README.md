@@ -87,7 +87,7 @@ python3 -m eML.classify <arguments>
 
 ### 💡 Notes
 
-- It is mandatory to apply classifier on data of Natural Killer cells only as it is designed and trained for these specific type of cells to classify them into NK sub types. Additionally, NK cells can be derived either through standard clustering and annotation steps or using automated cell type annotation tools like CellTypist.
+- It is mandatory to apply classifier on data of Natural Killer cells only as it is designed and trained for these specific type of cells to classify them into NK sub types. Additionally, NK cells can be derived either through standard clustering and annotation steps or using automated cell type annotation tools like CellTypist followed by inspection of NK cell markers.
 - If protein data is present and needs to be added to the classifier run, `--protein` should be flagged and `--protein_suffix` is required to replace `-TotalSeqC` to get format of `CD16ADT`.
 - Each step of execution can also be run separately using the **[interactive execution](https://finding-eml.readthedocs.io/en/latest/interactive.html)** method.
 - Reference data and protein file are already included in the package. `--protein_file`, `--ref_model`, `--ref_adata` need to be called as shown in the example run (`/app/…`).
